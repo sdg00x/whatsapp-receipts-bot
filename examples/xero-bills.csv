@@ -1,0 +1,9 @@
+*ContactName,*InvoiceNumber,*InvoiceDate,*DueDate,Description,*Quantity,*UnitAmount,*AccountCode,*TaxType,TrackingName1,TrackingOption1,Currency
+Shell,WA-B5583E5C,2026-11-03,2026-11-03,fuel at Shell,1,52.40,493,No VAT,,,GBP
+Northside Plumbing,WA-E4B74B94,2026-11-08,2026-11-08,boiler repair from Northside Plumbing,1,180.00,473,No VAT,Property,flat2,GBP
+Vodafone,WA-94CCDFC5,2026-11-12,2026-11-12,broadband at Vodafone,1,34.99,461,No VAT,,,GBP
+Clearbooks Ltd,WA-D2613ADC,2026-11-19,2026-11-19,accountant fee to Clearbooks Ltd,1,95.00,412,No VAT,,,GBP
+Dishoom,WA-E8E62A46,2026-11-21,2026-11-21,client lunch at Dishoom,1,64.00,420,No VAT,,,GBP
+Bridge Lettings,WA-05059AED,2026-12-02,2026-12-02,letting agent fee to Bridge Lettings,1,220.00,412,No VAT,Property,flat5,GBP
+NCP,WA-C0E0AE7C,2026-12-04,2026-12-04,parking at NCP,1,18.50,493,No VAT,,,GBP
+Unknown,WA-4A462E99,2026-12-09,2026-12-09,instagram ads,1,120.00,400,No VAT,,,GBP

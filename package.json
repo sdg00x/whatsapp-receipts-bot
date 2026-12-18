@@ -1,0 +1,28 @@
+{
+  "name": "whatsapp-receipts-bot",
+  "version": "1.0.0",
+  "description": "Send a receipt photo, voice note or text on WhatsApp. It reads it, categorises it for HMRC and keeps your books ready for Xero and Making Tax Digital.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "simulate": "tsx scripts/simulate.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "keywords": ["whatsapp", "twilio", "claude", "bookkeeping", "making-tax-digital", "xero", "hmrc"],
+  "author": "Samuel Ayo",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

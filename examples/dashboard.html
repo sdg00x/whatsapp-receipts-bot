@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your books</title>
+<style>
+  :root{--ink:#14161a;--muted:#6b7280;--line:#eceef1;--accent:#f26a1b}
+  *{box-sizing:border-box}body{margin:0;font:15px/1.5 Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff}
+  .wrap{max-width:980px;margin:0 auto;padding:40px 24px}
+  h1{font-size:26px;margin:0 0 4px}p.sub{color:var(--muted);margin:0 0 28px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:28px}
+  .card{border:1px solid var(--line);border-radius:14px;padding:18px}
+  .card .k{color:var(--muted);font-size:13px}.card .v{font-size:26px;font-weight:650;margin-top:4px}
+  .card.profit .v{color:var(--accent)}
+  .grid{display:grid;grid-template-columns:1fr 1.3fr;gap:20px}
+  h2{font-size:15px;margin:0 0 12px}
+  .bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:13px}
+  .bar .l{width:170px;color:var(--muted)}.bar .t{display:block;flex:1;background:#f6f7f9;border-radius:6px;height:10px;overflow:hidden}
+  .bar .f{display:block;height:100%;background:var(--accent);border-radius:6px}.bar .n{width:80px;text-align:right}
+  table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--muted);font-weight:500}td.r,th.r{text-align:right}
+  .pill{font-size:11px;padding:2px 8px;border-radius:99px;background:#f6f7f9;color:var(--muted)}
+  .pill.in{background:#fff1e8;color:var(--accent)}
+  a.btn{display:inline-block;margin-top:24px;background:var(--ink);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-size:14px}
+</style></head><body><div class="wrap">
+<h1>Your books</h1>
+<p class="sub">Q3 2026-27 · 2026-10-06 to 2027-01-05 · everything sent on WhatsApp</p>
+<div class="cards">
+  <div class="card"><div class="k">Money in</div><div class="v">£2,500.00</div></div>
+  <div class="card"><div class="k">Money out (allowable)</div><div class="v">£720.89</div></div>
+  <div class="card profit"><div class="k">Profit so far</div><div class="v">£1,779.11</div></div>
+</div>
+<div class="grid">
+  <div><h2>Where the money went</h2>
+  <div class="bar"><span class="l">Car, van and travel</span><span class="t"><span class="f" style="width:23%"></span></span><span class="n">£70.90</span></div><div class="bar"><span class="l">Repairs and maintenance</span><span class="t"><span class="f" style="width:57%"></span></span><span class="n">£180.00</span></div><div class="bar"><span class="l">Phone, stationery and office</span><span class="t"><span class="f" style="width:11%"></span></span><span class="n">£34.99</span></div><div class="bar"><span class="l">Business entertainment (not allowable)</span><span class="t"><span class="f" style="width:20%"></span></span><span class="n">£64.00</span></div><div class="bar"><span class="l">Advertising and marketing</span><span class="t"><span class="f" style="width:38%"></span></span><span class="n">£120.00</span></div><div class="bar"><span class="l">Accountant, legal and professional</span><span class="t"><span class="f" style="width:100%"></span></span><span class="n">£315.00</span></div>
+  </div>
+  <div><h2>Latest</h2><table><tr><th>Date</th><th>What</th><th>Type</th><th class="r">Amount</th></tr>
+  <tr><td>12-09</td><td><span style="color:#6b7280">instagram ads</span></td><td><span class="pill ">Marketing</span></td><td class="r">£120.00</td></tr><tr><td>12-04</td><td>NCP<br><span style="color:#6b7280">parking at NCP</span></td><td><span class="pill ">Travel</span></td><td class="r">£18.50</td></tr><tr><td>12-02</td><td>Bridge Lettings<br><span style="color:#6b7280">letting agent fee to Bridge Lettings · flat5</span></td><td><span class="pill ">Professional</span></td><td class="r">£220.00</td></tr><tr><td>11-28</td><td><span style="color:#6b7280">rent received · flat5</span></td><td><span class="pill in">Income</span></td><td class="r">£1,250.00</td></tr><tr><td>11-21</td><td>Dishoom<br><span style="color:#6b7280">client lunch at Dishoom</span></td><td><span class="pill ">Entertainment</span></td><td class="r">£64.00</td></tr><tr><td>11-19</td><td>Clearbooks Ltd<br><span style="color:#6b7280">accountant fee to Clearbooks Ltd</span></td><td><span class="pill ">Professional</span></td><td class="r">£95.00</td></tr><tr><td>11-12</td><td>Vodafone<br><span style="color:#6b7280">broadband at Vodafone</span></td><td><span class="pill ">Office</span></td><td class="r">£34.99</td></tr><tr><td>11-08</td><td>Northside Plumbing<br><span style="color:#6b7280">boiler repair from Northside Plumbing · flat2</span></td><td><span class="pill ">Repairs</span></td><td class="r">£180.00</td></tr><tr><td>11-05</td><td><span style="color:#6b7280">rent received · flat2</span></td><td><span class="pill in">Income</span></td><td class="r">£1,250.00</td></tr><tr><td>11-03</td><td>Shell<br><span style="color:#6b7280">fuel at Shell</span></td><td><span class="pill ">Travel</span></td><td class="r">£52.40</td></tr>
+  </table></div>
+</div>
+<a class="btn" href="xero-bills.csv">Download for Xero</a>
+</div></body></html>
